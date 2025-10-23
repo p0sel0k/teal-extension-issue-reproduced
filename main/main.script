@@ -1,0 +1,5 @@
+local test = require "main.test"
+
+function init(self)
+	test.test()
+end
